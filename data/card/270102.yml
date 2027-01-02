@@ -1,0 +1,160 @@
+about:
+  description: "Ping targets using TCP and UDP via tcping. Supports HTTP and HTTPS too. Inspired by Linux's ping utility. Written in Go"
+  license: MIT
+  homepage: 
+  head: 9a92d3f
+  archived: false
+  latestVersion: "v3.0.0"
+  latestRelease: "v3.0.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:09:52Z
+timeline:
+  created: 2021-02-25
+  lastCommit: 2027-01-01
+  lastVersion: 2027-01-01
+  lastRelease: 2027-01-01
+  lastPrerelease: 
+popularity:
+  star: 1393
+  watcher: 10
+  fork: 137
+  release: 28
+  contributor: 25
+  pullRequest: 343
+  issue: 106
+language:
+  Go: 572104
+  Shell: 23059
+  Makefile: 14304
+  PowerShell: 4677
+  Nix: 2818
+  Dockerfile: 1051
+totalBytes: 618013
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 1
+    openPR: 1
+    closedIssue: 0
+    openIssue: 0
+    commit: 153
+  last60d:
+    since: 2026-11-03
+    release: 1
+    mergedPR: 1
+    openPR: 1
+    closedIssue: 0
+    openIssue: 0
+    commit: 242
+  last90d:
+    since: 2026-10-04
+    release: 1
+    mergedPR: 1
+    openPR: 1
+    closedIssue: 0
+    openIssue: 0
+    commit: 360
+  last180d:
+    since: 2026-07-06
+    release: 1
+    mergedPR: 9
+    openPR: 1
+    closedIssue: 7
+    openIssue: 0
+    commit: 886
+  last360d:
+    since: 2026-01-07
+    release: 2
+    mergedPR: 42
+    openPR: 1
+    closedIssue: 12
+    openIssue: 0
+    commit: 974
+  last720d:
+    since: 2025-01-12
+    release: 4
+    mergedPR: 109
+    openPR: 1
+    closedIssue: 27
+    openIssue: 0
+    commit: 1185
+total:
+  release: 28
+  mergedPR: 296
+  openPR: 1
+  closedIssue: 105
+  openIssue: 1
+  commit: 1837
+---
+path: /home/runner/.x-repo/github.com/pouriyajamshidi/tcping
+collectedAt: 2027-01-02T07:09:53Z
+loc:
+  Go:
+    code: 13650
+    comments: 1960
+    blanks: 2747
+    files: 64
+  Json:
+    code: 3594
+    comments: 0
+    blanks: 0
+    files: 2
+  Yaml:
+    code: 630
+    comments: 183
+    blanks: 60
+    files: 9
+  Sh:
+    code: 368
+    comments: 99
+    blanks: 86
+    files: 3
+  Makefile:
+    code: 234
+    comments: 96
+    blanks: 56
+    files: 1
+  Nix:
+    code: 77
+    comments: 2
+    blanks: 4
+    files: 1
+  PowerShell:
+    code: 69
+    comments: 15
+    blanks: 12
+    files: 1
+  Bash:
+    code: 45
+    comments: 9
+    blanks: 8
+    files: 1
+  Fish:
+    code: 42
+    comments: 6
+    blanks: 8
+    files: 1
+  Toml:
+    code: 32
+    comments: 33
+    blanks: 13
+    files: 1
+  Dockerfile:
+    code: 13
+    comments: 13
+    blanks: 9
+    files: 1
+  Markdown:
+    code: 0
+    comments: 3171
+    blanks: 1615
+    files: 14
+total:
+  code: 19380
+  comments: 5662
+  blanks: 4656
+  files: 99
+---
+
+---
